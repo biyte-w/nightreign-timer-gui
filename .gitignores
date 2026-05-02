@@ -1,0 +1,25 @@
+*.pyproj
+
+#ignore scripts
+*.bat
+
+#ignore all logs
+*.log
+
+#ignore pycache
+__pycache__/
+
+#ignore build files
+dist/
+
+#ignore more build files
+build/
+
+#ignore some build files
+*.spec
+
+#Executables aka more build files
+*.exe
+
+#Developer notes
+notes.txt
